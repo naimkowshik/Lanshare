@@ -43,7 +43,7 @@ Shared files are stored in `C:\Users\<you>\LanShare` by default. You can change 
 You need [Rust](https://rustup.rs/) (stable) and Windows with the MSVC build tools.
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/lanshare.git
+git clone https://github.com/naimkowshik/Lanshare.git
 cd lanshare
 cargo build --release
 .\target\release\lanshare.exe
