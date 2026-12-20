@@ -1,17 +1,21 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="LanShare Pro: send files between your PC and phone over Wi-Fi" width="100%">
+<img src="assets/icon.png" alt="LanShare Pro icon" width="120">
 
-<br>
+# LanShare Pro
 
-<a href="https://github.com/naimkowshik/Lanshare/releases"><img src="docs/download.svg" alt="Download for Windows" width="320"></a>
+**Send files between your PC and phone over Wi-Fi.**<br>
+No cables. No cloud. No app to install on the phone.
 
-<br>
-
-[![Release](https://img.shields.io/github/v/release/naimkowshik/Lanshare?style=for-the-badge&color=6366f1&label=release)](https://github.com/naimkowshik/Lanshare/releases)
-[![Downloads](https://img.shields.io/github/downloads/naimkowshik/Lanshare/total?style=for-the-badge&color=a855f7)](https://github.com/naimkowshik/Lanshare/releases)
+[![Download](https://img.shields.io/badge/Download-for%20Windows-6366f1?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/naimkowshik/Lanshare/releases)
 [![Stars](https://img.shields.io/github/stars/naimkowshik/Lanshare?style=for-the-badge&logo=github&color=24292f)](https://github.com/naimkowshik/Lanshare/stargazers)
 [![License](https://img.shields.io/github/license/naimkowshik/Lanshare?style=for-the-badge&color=22c55e)](LICENSE)
+
+<br>
+
+<img src="docs/banner.svg" alt="A phone and a PC connected over Wi-Fi" width="100%">
+
+<br>
 
 [Highlights](#highlights) &nbsp;·&nbsp; [Get started](#get-started) &nbsp;·&nbsp; [Features](#features) &nbsp;·&nbsp; [Build from source](#build-from-source) &nbsp;·&nbsp; [Roadmap](#roadmap)
 
@@ -167,7 +171,5 @@ Released under the [MIT License](LICENSE).
 <br>
 
 **If LanShare saved you a cable, consider giving it a ⭐**
-
-<a href="https://github.com/naimkowshik/Lanshare/releases"><img src="docs/download.svg" alt="Download for Windows" width="260"></a>
 
 </div>
