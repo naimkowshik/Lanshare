@@ -1,0 +1,14 @@
+# Build output
+/target
+
+# Runtime folder created by the app while testing
+/shared
+
+# Compiled program (publish it as a GitHub Release instead)
+*.exe
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
